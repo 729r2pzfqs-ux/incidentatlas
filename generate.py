@@ -39,6 +39,9 @@ SITE_NAME = "Incident Atlas"
 DOMAIN = "incidentatlas.org"
 EMAIL = "info@incidentatlas.org"
 CSS_V = "1"
+TITLE_MAX = 60      # Ahrefs flags longer titles
+BRAND_SUFFIX = " | Incident Atlas"
+TITLES_LEN = {}
 
 GA_ID = "G-N4TYMK2S0R"
 AHREFS_KEY = "hxQr4FGQTuesGz5rJsT+WA"
@@ -180,6 +183,18 @@ class Park:
     @property
     def short(self):
         return re.sub(r" (National Park|National Recreation Area|National Seashore|National Lakeshore)( & Preserve| and Preserve)?$", "", self.display)
+
+
+ABBREV = [("National Historical Park", "NHP"), ("National Military Park", "NMP"),
+          ("National Historic Site", "NHS"), ("International Historic Site", "IHS"),
+          ("National River and Recreation Area", "NRRA"), ("and Preserve", "& Preserve"),
+          ("National Battlefield Park", "NBP"), ("National Scenic Trail", "NST")]
+
+
+def abbrev(name):
+    for a, b in ABBREV:
+        name = name.replace(a, b)
+    return name
 
 
 PARKS = {name: Park(name) for name in sorted(BY_PARK)}
@@ -347,6 +362,9 @@ def crumbs(items):
 
 
 def page(path, title, desc, body, ld=None, hero="", noindex=False):
+    if len(title) > TITLE_MAX and title.endswith(BRAND_SUFFIX):
+        title = title[: -len(BRAND_SUFFIX)]
+    TITLES_LEN[path] = len(title)
     if path in PAGES:
         sys.exit(f"duplicate path {path}")
     DESCS[path] = desc
@@ -715,7 +733,11 @@ def build_states():
             body.append("<p class=fig-sub>Smaller units with fewer than five recorded deaths: "
                         + ", ".join(f'<a href="{pk.url}">{esc(pk.display)}</a> ({pk.total})' for pk in other) + ".</p>")
         idx = len(parks) + len(hand)
-        title = f"Deaths in {name}: National Parks, Lakes and Incidents | Incident Atlas"
+        for title in (f"Deaths in {name}: National Parks, Lakes and Incidents",
+                      f"Deaths in {name}: National Parks and Incidents",
+                      f"Deaths and Incidents in {name}", f"{name} Deaths and Incidents"):
+            if len(title) <= TITLE_MAX:
+                break
         desc = (f"Deaths and serious incidents in {name}: {lead_txt}. Official NPS figures by cause and year, with safety notes and sources.")
         if len(desc) > 160:
             desc = f"Deaths and serious incidents in {name}: national park units and other places, with official NPS figures by cause and year and safety notes."
@@ -758,9 +780,17 @@ def build_parks():
         srcs = [["National Park Service, mortality data CY2007 to CY2026", NPS_SOURCE]] + [list(s) for s in ex.get("sources", [])]
         body.append(sources_block(srcs))
         body.append(updated_line())
-        title = ex.get("title") or f"{pk.display} Deaths: {n(pk.total)} Since 2007 by Cause and Year"
-        if len(title) > 75 and not ex.get("title"):
-            title = f"{pk.short} Deaths: {n(pk.total)} Since 2007 by Cause and Year"
+        title = ex.get("title")
+        if not title:
+            for t in (f"{pk.display} Deaths: {n(pk.total)} Since 2007 by Cause",
+                      f"{pk.display} Deaths: {n(pk.total)} Since 2007",
+                      f"{pk.short} Deaths: {n(pk.total)} Since 2007",
+                      f"{pk.short} Deaths Since 2007",
+                      f"{abbrev(pk.short)} Deaths: {n(pk.total)} Since 2007",
+                      f"{abbrev(pk.short)} Deaths Since 2007"):
+                title = t
+                if len(t) <= TITLE_MAX:
+                    break
         top_causes = ", ".join(cause_label(c_).lower() for c_, _ in counts(pk.rows, "cause").most_common(3) if c_ != "Undetermined")
         desc = ex.get("desc") or f"{pk.display} recorded {plural(pk.total, 'death')} from 2007 to February 2026, per NPS records. Leading causes: {top_causes}. Figures by year and age."
         if len(desc) > 160:
@@ -957,6 +987,9 @@ def build_static_pages():
 
 def check():
     errors, seen, titles = [], {}, {}
+    for path, k in TITLES_LEN.items():
+        if k > TITLE_MAX and path not in NOINDEX:
+            errors.append(f"title length {k} on {path}")
     for path, d in DESCS.items():
         if not 120 <= len(d) <= 160:
             errors.append(f"description length {len(d)} on {path}: {d}")
