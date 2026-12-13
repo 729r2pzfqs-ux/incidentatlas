@@ -19,6 +19,10 @@ countries:
   pakistan: {name: Pakistan, continent: Asia}
   new-zealand: {name: New Zealand, continent: Oceania}
   australia: {name: Australia, continent: Oceania}
+  united-kingdom: {name: United Kingdom, continent: Europe}
+  switzerland: {name: Switzerland, continent: Europe}
+  france: {name: France, continent: Europe}
+  tanzania: {name: Tanzania, continent: Africa}
 
 featured:   # home page order, by search demand
   - nutty-putty-cave
@@ -33,6 +37,10 @@ featured:   # home page order, by search demand
   - half-dome
   - night-of-the-grizzlies
   - dreamworld
+  - ben-nevis
+  - matterhorn
+  - wellington-avalanche
+  - jersey-shore-1916
 
 places:
 
@@ -458,3 +466,300 @@ places:
   sources:
     - ["Queensland Office of Work Health and Safety Prosecutor, Ardent Leisure fined $3.6m", "https://owhsp.qld.gov.au/news-and-media/ardent-leisure-limited-fined-36m-over-dreamworld-fatalities"]
     - ["SBS News, Ardent Leisure fined $3.6m (Sept 2020)", "https://www.sbs.com.au/news/dreamworld-s-parent-company-ardent-leisure-fined-3-6m-over-fatal-thunder-river-rapids-ride-tragedy"]
+
+- id: ben-nevis
+  kind: place
+  path: /united-kingdom/scotland/ben-nevis/
+  country: united-kingdom
+  region: Scotland
+  type: Mountain
+  name: Ben Nevis
+  title: "Ben Nevis Deaths: Avalanches, Falls and Mountain Rescue Figures"
+  h1: "Ben Nevis deaths and mountain rescue"
+  desc: "More than 100 people have died on Ben Nevis since records began in 1849. The main causes, the deadliest avalanches and the latest Scottish rescue figures."
+  lead: "Ben Nevis, near Fort William in the Scottish Highlands, is the highest mountain in the United Kingdom at 1,345 metres. About 150,000 people visit it each year. More than 100 deaths have been recorded on the mountain since record keeping began in 1849, most of them in winter avalanches and climbing falls on its north face."
+  facts:
+    - ["1,345 m", "highest point in the UK"]
+    - ["100+", "deaths recorded since 1849"]
+    - ["150,000", "visitors a year"]
+    - ["160", "Lochaber MRT callouts in 2025"]
+  sections:
+    - h: Why people die on Ben Nevis
+      p:
+        - "Most visitors walk the Mountain Track from Glen Nevis, which is a long but straightforward path in summer. The danger rises sharply in poor visibility and in winter. The summit plateau is close to the edge of the north face cliffs, and walkers descending in fog can stray towards the gullies. In the late 1990s Lochaber Mountain Rescue Team put up two posts on the plateau to help walkers find the right line down."
+        - "The north face is one of Britain's best known winter climbing venues, and that is where most deaths occur. Fatalities on the mountain happen most often in avalanches and in falls on the harder routes. Tower Ridge was regraded in 2009 at the request of the rescue team because so many parties were benighted or got into trouble on it."
+    - h: Avalanches
+      p:
+        - "Avalanches happen on Ben Nevis every winter. Three people died in avalanches in 1970 and again in 2019, and two died in each of the 2009 and 2016 avalanches. An experienced climber was killed in an avalanche on the north face in 2022. In December 1998, four climbers died in an avalanche on nearby Aonach Mòr, and two days later a fifth climber died after slipping on ice on Ben Nevis."
+    - h: Rescue figures
+      p:
+        - "Scottish Mountain Rescue recorded 798 separate incidents across Scotland in 2025, of which 38 involved a death. Ben Nevis and its neighbouring tops are listed among the places with the most incidents. Lochaber Mountain Rescue Team, which covers the mountain, was called out 160 times that year and spent 6,162 hours on rescues."
+  table:
+    caption: "Deadly avalanches on Ben Nevis and nearby, as listed by Wikipedia"
+    head: ["Year", "Place", "Deaths"]
+    rows:
+      - ["1970", "Ben Nevis", "3"]
+      - ["1998", "Aonach Mòr", "4"]
+      - ["2009", "Ben Nevis", "2"]
+      - ["2016", "Ben Nevis", "2"]
+      - ["2019", "Ben Nevis", "3"]
+      - ["2022", "Ben Nevis, north face", "1"]
+  safety: "Check the Mountain Weather Information Service and the Scottish Avalanche Information Service forecasts before going up. In winter carry an ice axe and crampons and know how to use them, take a map and compass, and know the bearings off the summit plateau. In an emergency call 999, ask for the police, then mountain rescue."
+  maps: "Ben Nevis"
+  sources:
+    - ["Ben Nevis, Wikipedia", "https://en.wikipedia.org/wiki/Ben_Nevis"]
+    - ["Scottish Mountain Rescue statistics report 2025", "https://www.scottishmountainrescue.org/wp-content/uploads/2026/05/SMR_Statistics_Report_2025_v5.pdf"]
+
+- id: snowdon
+  kind: place
+  path: /united-kingdom/wales/snowdon/
+  country: united-kingdom
+  region: Wales
+  type: Mountain
+  name: Snowdon (Yr Wyddfa)
+  short: Snowdon
+  title: "Snowdon (Yr Wyddfa) Deaths and Mountain Rescue Callouts"
+  h1: "Snowdon (Yr Wyddfa) deaths and mountain rescue"
+  desc: "Snowdon is the busiest mountain in Britain, with over 540,000 walkers in 2022. Why people die there, the winter dangers and the rescue team callout figures."
+  lead: "Snowdon, or Yr Wyddfa, is the highest mountain in Wales at 1,085 metres and the busiest in Britain: 543,541 people walked up it in 2022. Many inexperienced walkers have died on its main paths over the years, often after falls in winter conditions. The local volunteer rescue team was called out more than 300 times in 2023, a record."
+  facts:
+    - ["1,085 m", "highest point in Wales"]
+    - ["543,541", "walkers in 2022"]
+    - ["301", "Llanberis MRT callouts in 2023"]
+    - ["4", "deaths in Jan to Feb 2009"]
+  sections:
+    - h: Why people get into trouble
+      p:
+        - "Six main paths lead to the summit, and a railway runs up from Llanberis, so many visitors arrive with little hill experience. In winter the paths become far more dangerous. Llanberis Mountain Rescue Team warns that additional skills, equipment and knowledge are needed when snow and ice are on the ground."
+        - "Most deaths follow falls. In January and February 2009 four people died on the mountain, three of them in falls. Four people also died on Snowdon in 2021."
+    - h: A busy rescue team
+      p:
+        - "Llanberis Mountain Rescue Team, made up of volunteers, covers Snowdon and the surrounding peaks. It passed 100 callouts in a year for the first time in 2008 and 200 in 2016. In 2023 it reached 301 callouts, the first time it had passed 300, and the team says callouts have risen 300 per cent in 15 years. Many of them are to walkers on Snowdon, often during busy holiday periods."
+  safety: "Start early, check the mountain forecast and turn back if the weather closes in. In winter, do not go up without an ice axe, crampons and the skills to use them. Carry a map and compass as well as a phone. In an emergency call 999, ask for the police, then mountain rescue."
+  maps: "Snowdon summit"
+  sources:
+    - ["Snowdon, Wikipedia", "https://en.wikipedia.org/wiki/Snowdon"]
+    - ["Llanberis rescue team callouts top 300 in 2023, grough", "https://grough.co.uk/magazine/2023/12/18/llanberis-rescue-team-volunteers-close-to-limit-as-callouts-top-300-in-2023"]
+
+- id: matterhorn
+  kind: place
+  path: /switzerland/matterhorn/
+  country: switzerland
+  type: Mountain
+  name: Matterhorn
+  title: "Matterhorn Deaths: Over 500 Climbers Since the 1865 First Ascent"
+  h1: "Matterhorn deaths since the first ascent"
+  desc: "More than 500 climbers are estimated to have died on the Matterhorn since 1865, about 12 a year. The first ascent disaster and why the Hörnli ridge is deadly."
+  lead: "The Matterhorn, on the border of Switzerland and Italy above Zermatt, is one of the deadliest mountains in the world. More than 500 climbers are estimated to have died on it since the first ascent in 1865, when four of the seven men in the summit party fell to their deaths on the way down. In the ten years from 2005 to 2015 an average of about twelve people died there each year."
+  facts:
+    - ["4,478 m", "summit height"]
+    - ["500+", "estimated deaths since 1865"]
+    - ["About 12", "deaths a year, 2005 to 2015"]
+    - ["4 of 7", "died on the first ascent"]
+  sections:
+    - h: The 1865 first ascent
+      p:
+        - "On 14 July 1865 a party of seven led by Edward Whymper reached the summit by the Hörnli ridge, the first people to do so. On the way down, one of the less experienced climbers slipped and pulled three others off. The rope linking them to the rest of the party broke, and Michel Croz, Douglas Hadow, Charles Hudson and Lord Francis Douglas fell to the Matterhorn Glacier. Douglas's body was never found."
+        - "Whymper later saw that the rope that broke was the oldest and weakest of the three they had brought. One of the surviving guides was accused of cutting it, but the official inquest found no proof of that."
+    - h: Why so many people die
+      p:
+        - "Each summer large numbers of climbers, many with guides, try the Hörnli ridge from the Hörnli Hut. By modern standards it is a fairly difficult climb rather than an extreme one, and fixed ropes help on parts of it, which draws climbers who may be out of their depth. The faces are steep, the descent is long, and rockfall and sudden storms add to the danger. In the summer of 2018 at least ten people died on the mountain."
+        - "Melting ice has also revealed climbers who went missing decades ago. Remains of a French skier who disappeared in 1954 were found in 2005, and two Japanese climbers missing since 1970 were found in 2015."
+  safety: "Most deaths are on the descent. Climbers are advised to go with a local guide if they are not experienced on long alpine rock ridges, to be fit enough to climb fast, and to turn back if they are not on schedule. Since 2015 the Hörnli Hut has limited the number of beds."
+  maps: "Matterhorn"
+  sources:
+    - ["Matterhorn, Wikipedia", "https://en.wikipedia.org/wiki/Matterhorn"]
+
+- id: mont-blanc
+  kind: place
+  path: /france/mont-blanc/
+  country: france
+  type: Mountain
+  name: Mont Blanc
+  title: "Mont Blanc Deaths: The Goûter Couloir and Yearly Climbing Toll"
+  h1: "Mont Blanc deaths and the Goûter couloir"
+  desc: "Between 10 and 20 climbers die on Mont Blanc each year. The Goûter couloir alone saw 74 deaths from 1990 to 2011. Plus the air crashes and the 1999 tunnel fire."
+  lead: "Mont Blanc, on the border of France and Italy above Chamonix, is the highest mountain in the Alps. About 20,000 people try to climb it each year, and between 10 and 20 die in a typical year: in 2017, 14 climbers died and two more went missing. The single most dangerous spot is the Goûter couloir on the normal route, where 74 people died between 1990 and 2011."
+  facts:
+    - ["About 4,806 m", "summit height, varies with the ice"]
+    - ["10 to 20", "climbing deaths a year"]
+    - ["74", "deaths in the Goûter couloir, 1990 to 2011"]
+    - ["39", "killed in the 1999 tunnel fire"]
+  sections:
+    - h: The Goûter couloir
+      p:
+        - "Most climbers use the Goûter route, which usually takes two days. Between the Tête Rousse refuge at 3,187 metres and the Goûter refuge at 3,830 metres it crosses the Grand Couloir, a gully swept by frequent rockfall. A French study counted 74 deaths on that stretch between 1990 and 2011. In 2015 the Goûter hut was closed for some days by municipal order because the rockfall danger was so high."
+        - "Media reports sometimes claim that around 100 people a year die on Mont Blanc. Reported figures since the 1990s are much lower, between 10 and 20 a year."
+    - h: Other disasters on the mountain
+      p:
+        - "Two Air India airliners crashed into Mont Blanc while approaching Geneva airport: Flight 245 in 1950, killing 48 people, and Flight 101 in 1966, killing 117. In 1999 a lorry caught fire in the Mont Blanc road tunnel under the mountain and 39 people died. The tunnel reopened three years later with a parallel escape shaft, extra safety bays and a fire station halfway through."
+  safety: "Cross the Goûter couloir quickly, early in the day and wearing a helmet, and do not stop in it. Book the refuges in advance, acclimatise on smaller peaks first, and check conditions with the Chamonix mountain office before setting out."
+  maps: "Mont Blanc"
+  sources:
+    - ["Mont Blanc, Wikipedia", "https://en.wikipedia.org/wiki/Mont_Blanc"]
+
+- id: kilimanjaro
+  kind: place
+  path: /tanzania/mount-kilimanjaro/
+  country: tanzania
+  type: Mountain
+  name: Mount Kilimanjaro
+  short: Kilimanjaro
+  title: "Kilimanjaro Deaths: Altitude Sickness, Falls and the Medical Record"
+  h1: "Mount Kilimanjaro deaths and altitude sickness"
+  desc: "Kilimanjaro needs no climbing skill, but altitude kills. A hospital in Moshi recorded 25 climber deaths from 1996 to 2003, 14 of them from altitude illness."
+  lead: "Mount Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 metres. It is a trek rather than a technical climb, but its height makes altitude sickness a serious risk. The Kilimanjaro Christian Medical Centre in Moshi recorded 25 deaths among climbers between January 1996 and October 2003, more than half of them from high altitude illness."
+  facts:
+    - ["5,895 m", "Uhuru Peak"]
+    - ["25", "climber deaths, Jan 1996 to Oct 2003"]
+    - ["14", "of those from altitude illness"]
+    - ["7", "established routes to the top"]
+  sections:
+    - h: How climbers die
+      p:
+        - "The medical centre's figures break down as follows. Fourteen of the 25 deaths were caused by advanced high altitude illness: fluid on the brain (HACE), fluid on the lungs (HAPE), or both. The other eleven were caused by trauma (3), heart attacks (4), pneumonia (2), heart and lung failure from another cause (1) and appendicitis (1). Falls and rock slides on steep sections have also killed trekkers."
+        - "Short itineraries add to the risk. The Marangu route is one of the shortest and has the lowest summit success rate, and many trekkers add an extra day at Horombo Hut to acclimatise. The Machame route usually takes six to seven days and Lemosho six to eight."
+  safety: "Choose a route with at least one acclimatisation day, climb slowly, and go down at once if you have a severe headache, confusion, loss of balance or breathlessness at rest. These are warning signs of HACE and HAPE, which can kill within hours."
+  maps: "Uhuru Peak Kilimanjaro"
+  sources:
+    - ["Mount Kilimanjaro, Wikipedia (citing Kilimanjaro Christian Medical Centre data)", "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"]
+
+- id: stevens-pass
+  kind: place
+  path: /united-states/washington/stevens-pass/
+  country: united-states
+  region: WA
+  type: Mountain pass
+  name: Stevens Pass
+  title: "Stevens Pass Avalanches: Wellington 1910 and Tunnel Creek 2012"
+  h1: "Stevens Pass avalanche deaths"
+  desc: "Stevens Pass in Washington's Cascades was the site of the deadliest US avalanche, Wellington in 1910 with 96 dead, and the 2012 Tunnel Creek avalanche."
+  lead: "Stevens Pass crosses the Cascade Mountains of Washington on the border of King and Chelan counties. It has seen two of the best known avalanche disasters in the United States. The Wellington avalanche of 1910, which swept two snowbound trains off the railway and killed 96 people, is still the deadliest in US history. About a mile away, the Tunnel Creek avalanche killed three expert skiers in 2012."
+  facts:
+    - ["96", "killed at Wellington, 1910"]
+    - ["3", "killed at Tunnel Creek, 2012"]
+    - ["About 1 mile", "between the two sites"]
+  sections:
+    - h: Two disasters 102 years apart
+      p:
+        - "In 1910 the Great Northern Railway crossed the pass through the original Cascade Tunnel, with the small railway town of Wellington at its west end. After a nine-day blizzard trapped two trains there, a slab of snow broke loose from Windy Mountain early on 1 March 1910 and threw the trains into the valley below."
+        - "In February 2012 a group of 16 top skiers and snowboarders set off together into the Tunnel Creek backcountry next to the Stevens Pass ski area. A slab avalanche caught five of them and killed three."
+  safety: "The backcountry around Stevens Pass is avalanche terrain. Check the Northwest Avalanche Center forecast, carry a beacon, shovel and probe, and travel one at a time on steep slopes. The old Wellington site can be visited on the Iron Goat Trail."
+  maps: "Stevens Pass Washington"
+  sources:
+    - ["Wellington, Washington, Wikipedia", "https://en.wikipedia.org/wiki/Wellington_avalanche"]
+    - ["2012 Tunnel Creek avalanche, Wikipedia", "https://en.wikipedia.org/wiki/2012_Tunnel_Creek_avalanche"]
+
+- id: wellington-avalanche
+  kind: incident
+  parent: stevens-pass
+  path: /united-states/washington/stevens-pass/wellington-avalanche-1910/
+  country: united-states
+  region: WA
+  type: Avalanche
+  name: Wellington avalanche (1910)
+  short: Wellington avalanche
+  title: "Wellington Avalanche 1910: The Deadliest Avalanche in US History"
+  h1: "The 1910 Wellington avalanche"
+  desc: "On 1 March 1910 an avalanche at Wellington, Washington swept two snowbound trains into a canyon and killed 96 people, the deadliest avalanche in US history."
+  lead: "Just after 1 a.m. on 1 March 1910, an avalanche on Windy Mountain hit the railway town of Wellington near Stevens Pass, Washington. It threw two trains that had been trapped by snow for days about 150 feet down into the Tye River valley. Ninety-six people were killed: 35 passengers, 58 railway employees on the trains and three in the depot. It is the deadliest avalanche in US history."
+  facts:
+    - ["96", "killed"]
+    - ["23", "survivors"]
+    - ["1 Mar 1910", "date"]
+    - ["11 ft", "of snow on the worst day of the blizzard"]
+  sections:
+    - h: Trapped by the blizzard
+      p:
+        - "For nine days at the end of February 1910 a severe blizzard hit the Cascades. Up to a foot of snow fell every hour, and eleven feet fell on the worst day. A passenger train and a mail train, both heading from Spokane to Seattle on the Great Northern Railway, were stopped at Wellington. Snowplows could not clear the line through repeated slides between Scenic and Leavenworth."
+        - "Late on 28 February the snow turned to rain and a warm wind. A forest fire had recently burned the slopes above the town, leaving little to hold the snow."
+    - h: The avalanche
+      p:
+        - "During a thunderstorm just after 1 a.m. on 1 March, a slab of snow broke away from the side of Windy Mountain. A mass about ten feet high, half a mile long and a quarter of a mile wide hit the depot and the trains, where most people were asleep. Railway workers staying in the hotel and other buildings rushed out and pulled 23 people alive from the wreckage."
+        - "The search had to stop because of the weather, and the last bodies were not recovered until late July, 21 weeks later. Three days after Wellington, the Rogers Pass avalanche in nearby British Columbia killed 63 railway workers."
+    - h: Afterwards
+      p:
+        - "In October 1910 Wellington was quietly renamed Tye, and the railway began building concrete snow sheds over the nearby track. When the second, longer Cascade Tunnel opened in 1929 the depot closed and the town was abandoned. The old track bed and snow sheds are now part of the Iron Goat Trail."
+  timeline:
+    - ["Late Feb 1910", "Nine-day blizzard traps two trains at Wellington."]
+    - ["28 Feb 1910", "Snow turns to rain and warm wind."]
+    - ["1 Mar 1910, about 1 a.m.", "Avalanche sweeps the trains into the Tye River valley; 96 die."]
+    - ["July 1910", "Last bodies recovered."]
+    - ["Oct 1910", "Town renamed Tye; snow sheds begun."]
+    - ["1929", "New Cascade Tunnel opens; town abandoned."]
+  safety: "Today the site is reached on the Iron Goat Trail off US Highway 2. The surrounding slopes are still avalanche terrain in winter."
+  maps: "Iron Goat Trail Wellington Washington"
+  sources:
+    - ["Wellington, Washington (1910 avalanche), Wikipedia", "https://en.wikipedia.org/wiki/Wellington_avalanche"]
+
+- id: tunnel-creek-avalanche
+  kind: incident
+  parent: stevens-pass
+  path: /united-states/washington/stevens-pass/tunnel-creek-avalanche-2012/
+  country: united-states
+  region: WA
+  type: Avalanche
+  name: Tunnel Creek avalanche (2012)
+  short: Tunnel Creek avalanche
+  title: "Tunnel Creek Avalanche 2012: What Happened at Stevens Pass"
+  h1: "The 2012 Tunnel Creek avalanche"
+  desc: "On 19 February 2012 an avalanche in Tunnel Creek at Stevens Pass, Washington killed three expert skiers out of a group of 16. What happened and why."
+  lead: "At about noon on 19 February 2012, a slab avalanche in the Tunnel Creek area next to the Stevens Pass ski area in Washington caught five members of a group of 16 expert skiers and snowboarders. Three of them were killed. One survivor was saved by an avalanche airbag."
+  facts:
+    - ["3", "killed"]
+    - ["16", "skiers and snowboarders in the group"]
+    - ["2,650 ft", "vertical drop of the slide"]
+    - ["32 in", "of new snow three days before"]
+  sections:
+    - h: What happened
+      p:
+        - "Three days earlier a large storm had dropped 32 inches of snow on Stevens Pass, leaving an unstable snowpack. The group, many of them well known professional skiers and members of the ski media, had been brought together by the ski area's marketing director to ski the backcountry run together."
+        - "One or more of the skiers triggered the slide about 300 feet below the top, at about 5,800 feet on a 42-degree slope. The slab was about 200 feet across and three feet deep, and it ran down a vertical drop of 2,650 feet, carrying five people with it. One skier wedged himself between two trees and the slide passed over him. Another deployed an avalanche airbag and was dug out by others with minor injuries. The other three died of blunt force trauma and asphyxia."
+    - h: Snow Fall
+      p:
+        - "In December 2012 The New York Times published Snow Fall, a long multimedia account of the avalanche by John Branch. It won the 2013 Pulitzer Prize for Feature Writing."
+  timeline:
+    - ["16 Feb 2012", "Storm drops 32 inches of snow on Stevens Pass."]
+    - ["19 Feb 2012, about noon", "Group of 16 triggers the slide; five are carried down and three die."]
+    - ["Dec 2012", "The New York Times publishes Snow Fall."]
+  safety: "Big groups on one slope raise the risk. Avalanche educators stress spreading out, crossing steep slopes one at a time and turning back after heavy new snow, however experienced the group."
+  maps: "Tunnel Creek Stevens Pass"
+  sources:
+    - ["2012 Tunnel Creek avalanche, Wikipedia", "https://en.wikipedia.org/wiki/2012_Tunnel_Creek_avalanche"]
+
+- id: jersey-shore-1916
+  kind: place
+  path: /united-states/new-jersey/1916-jersey-shore-shark-attacks/
+  country: united-states
+  region: NJ
+  type: Beach
+  name: 1916 Jersey Shore shark attacks
+  short: 1916 Jersey Shore sharks
+  title: "1916 Jersey Shore Shark Attacks: 4 Killed in 12 Days"
+  h1: "The 1916 Jersey Shore shark attacks"
+  desc: "Between 1 and 12 July 1916 sharks killed four people and injured one on the New Jersey coast and in Matawan Creek. What happened and the shark hunt after."
+  lead: "Between 1 and 12 July 1916, five people were attacked by sharks on the coast of New Jersey and four of them died. The first two deaths were on ocean beaches at Beach Haven and Spring Lake. The last three attacks happened inland, in Matawan Creek near Keyport. The attacks came during a heat wave and set off a wave of panic and shark hunts along the East Coast."
+  facts:
+    - ["4", "killed"]
+    - ["1", "injured, survived"]
+    - ["12 days", "1 to 12 July 1916"]
+    - ["$250,000", "estimated lost tourism at the time"]
+  sections:
+    - h: The attacks
+      p:
+        - "On 1 July a 23-year-old man from Philadelphia on holiday at Beach Haven, on Long Beach Island, was bitten in the legs while swimming. Lifeguards pulled him out, but he bled to death at his hotel that evening. Beaches stayed open."
+        - "On 6 July a 27-year-old hotel worker was attacked about 130 yards offshore at Spring Lake, 45 miles to the north. Lifeguards reached him in a boat, but he died on the way to shore."
+        - "On 12 July a shark entered Matawan Creek, a tidal creek about 30 miles further north and inland of Raritan Bay. It killed an 11-year-old boy who was swimming with friends, then fatally injured a 24-year-old local man who dived in to recover the boy's body. About 30 minutes later, half a mile away, it bit a 14-year-old boy, who was pulled free by his brother and a friend and survived."
+    - h: Panic and shark hunts
+      p:
+        - "The attacks made front pages across the country. Resort towns put steel nets around their beaches, Matawan residents set nets and dynamite in the creek, and a $100 reward was offered for any shark killed there. The House of Representatives set aside $5,000 to deal with the threat, and hundreds of sharks were caught along the East Coast."
+        - "On 14 July a young great white shark about 7.5 feet long was caught in Raritan Bay, a few miles from the creek mouth, with what scientists identified as human remains inside. No further attacks were reported that year. Experts still debate whether a great white or a bull shark, which can swim into fresh and brackish water, was responsible, and whether more than one shark was involved."
+  timeline:
+    - ["1 Jul 1916", "Fatal attack at Beach Haven."]
+    - ["6 Jul 1916", "Fatal attack at Spring Lake."]
+    - ["12 Jul 1916", "Two fatal attacks and one non-fatal attack in Matawan Creek."]
+    - ["14 Jul 1916", "Great white shark caught in Raritan Bay."]
+  safety: "Fatal shark attacks in New Jersey remain extremely rare. Swim at guarded beaches, stay out of the water at dawn and dusk and near fishing activity, and leave the water if a shark is reported."
+  maps: "Matawan Creek New Jersey"
+  sources:
+    - ["Jersey Shore shark attacks of 1916, Wikipedia", "https://en.wikipedia.org/wiki/Jersey_Shore_shark_attacks_of_1916"]
