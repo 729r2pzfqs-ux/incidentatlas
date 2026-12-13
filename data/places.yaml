@@ -1,0 +1,460 @@
+# Hand-written place and incident pages.
+#
+# kind: place    - a place (lake, trail, cave, mountain, theme park ...)
+# kind: incident - a single event, listed under its parent place
+# kind: nps      - extra content for an NPS data page (matched on `nps`, the
+#                  park name exactly as in data/nps-mortality.csv)
+#
+# path: the full URL path. Country first, then state or region if the country
+#       has them, then the place, then the incident.
+# Names of people: only adults whose names officials released and the press
+# reported widely. Never in titles, never for minors.
+# Every factual sentence must be backed by an entry in `sources`.
+
+checked: 2026-12-13
+
+countries:
+  united-states: {name: United States, continent: North America}
+  nepal: {name: Nepal, continent: Asia}
+  pakistan: {name: Pakistan, continent: Asia}
+  new-zealand: {name: New Zealand, continent: Oceania}
+  australia: {name: Australia, continent: Oceania}
+
+featured:   # home page order, by search demand
+  - nutty-putty-cave
+  - treadwell-bear-attack
+  - lake-lanier
+  - angels-landing
+  - mount-everest
+  - everest-1996
+  - whakaari
+  - verruckt
+  - lake-mead
+  - half-dome
+  - night-of-the-grizzlies
+  - dreamworld
+
+places:
+
+- id: nutty-putty-cave
+  kind: place
+  path: /united-states/utah/nutty-putty-cave/
+  country: united-states
+  region: UT
+  type: Cave
+  name: Nutty Putty Cave
+  title: "Nutty Putty Cave: What Happened in 2009 and Why It Was Sealed"
+  h1: "Nutty Putty Cave: the 2009 accident and why the cave was sealed"
+  desc: "Nutty Putty Cave in Utah was sealed in 2009 after a caver died stuck head-down in a narrow passage for about 27 hours. Timeline, rescue and earlier incidents."
+  lead: "Nutty Putty Cave is a small hydrothermal cave west of Utah Lake in Utah County. On 24 November 2009 a 26-year-old caver, John Edward Jones, became wedged head-down in an unmapped crevice about 400 feet from the entrance. He died about 27 hours later, and the cave was sealed with his body inside."
+  facts:
+    - ["About 1,400 ft", "of mapped passages"]
+    - ["4 rescues", "of stuck cavers before 2009"]
+    - ["27 hours", "length of the 2009 rescue attempt"]
+    - ["Sealed", "since late 2009"]
+  sections:
+    - h: The cave
+      p:
+        - "Nutty Putty is a hydrothermal cave: hot groundwater dissolved the rock from below, leaving about 1,400 feet of tight chutes and crawlways. The soft clay in its passages gave the cave its name. It was first explored in 1960 and became popular with Boy Scout groups and students, with more than 5,000 visitors a year by 2006."
+        - "Its narrow passages caused trouble long before 2009. Cavers and scouts had to be rescued from tight spots four times. A gate was installed in May 2006 and the cave was closed, then reopened on 18 May 2009 under a permit system."
+    - h: The November 2009 accident
+      p:
+        - "On 24 November 2009, John Jones, a medical student, entered the cave with family and friends. Looking for a known squeeze called the Birth Canal, he went head-first into an unmapped passage now known as Ed's Push. It narrowed into a vertical fissure about 10 by 18 inches, and he slid down into it upside down."
+        - "Rescuers worked through the night and the next day. They rigged a rope-and-pulley system to pull him up, but part of the system failed. He lost consciousness and was pronounced dead at 11:56 pm on 25 November, about 27 hours after he became stuck. Hanging head-down and compressed for so long strained his heart until it stopped."
+    - h: Why the cave was sealed
+      p:
+        - "Rescue teams judged that recovering his body would put more lives at risk. With the agreement of his family and the landowner, explosives were used to collapse the ceiling near where he lay, and all entrances were filled with concrete. The cave is permanently closed and serves as his resting place, marked by a memorial plaque."
+        - "The 2016 film The Last Descent dramatised the accident."
+  timeline:
+    - ["1960", "Cave first explored."]
+    - ["Before 2009", "Four rescues of cavers and scouts stuck in tight passages."]
+    - ["24 May 2006", "Gate installed and cave closed."]
+    - ["18 May 2009", "Cave reopens under a permit system."]
+    - ["24 Nov 2009", "Caver becomes stuck head-down in Ed's Push."]
+    - ["25 Nov 2009, 11:56 pm", "He is pronounced dead after about 27 hours."]
+    - ["Dec 2009", "Cave sealed with concrete."]
+  safety: "Caving deaths are rare, but tight vertical squeezes are among the most dangerous places underground because a trapped person cannot move to free themselves. Caving groups advise never entering unmapped passages head-first and always going with experienced cavers who know the cave."
+  maps: "Nutty Putty Cave, Utah"
+  sources:
+    - ["Nutty Putty Cave, Wikipedia", "https://en.wikipedia.org/wiki/Nutty_Putty_Cave"]
+
+- id: treadwell-bear-attack
+  kind: incident
+  path: /united-states/alaska/katmai-national-park-and-preserve/treadwell-bear-attack-2003/
+  country: united-states
+  region: AK
+  parent_nps: Katmai National Park & Preserve
+  type: Wildlife
+  name: Timothy Treadwell and Amie Huguenard bear attack (2003)
+  short: Treadwell bear attack (2003)
+  title: "Timothy Treadwell Bear Attack: What Happened in Katmai (2003)"
+  h1: "The Timothy Treadwell bear attack in Katmai National Park (2003)"
+  desc: "Timothy Treadwell and Amie Huguenard were killed by a brown bear in Katmai National Park, Alaska, on 5 October 2003. What happened and the aftermath."
+  lead: "Timothy Treadwell, a self-taught bear enthusiast, and his partner Amie Huguenard, 37, were killed by a brown bear at their camp in Katmai National Park, Alaska, on 5 October 2003. It was the first known fatal bear attack in the park's history."
+  facts:
+    - ["5 Oct 2003", "date of the attack"]
+    - ["13 summers", "Treadwell spent among Katmai's bears"]
+    - ["2 killed", "Treadwell and Huguenard"]
+    - ["First", "known fatal bear attack in Katmai"]
+  sections:
+    - h: Who Timothy Treadwell was
+      p:
+        - "Treadwell spent 13 summers living close to the coastal brown bears of Katmai, filming them and giving them names. He co-founded the group Grizzly People to campaign for bear protection and spoke about bears in schools."
+    - h: What happened
+      p:
+        - "In autumn 2003 Treadwell stayed later in the season than usual. Food was scarce and the bears still in the area were hungry and competing for the last salmon. Late that summer he had moved his camp to the Kaflia Bay area, near a salmon stream that bears used heavily."
+        - "On 6 October an air taxi pilot arrived to fly them out and found the camp occupied by a bear. Rangers who came to the site shot a large old male brown bear that was guarding the camp, and a younger bear that charged them. The remains of both victims were found at the camp."
+    - h: Aftermath
+      p:
+        - "Werner Herzog's 2005 documentary Grizzly Man used Treadwell's own footage and brought the story to a wide audience. Bear experts have pointed to the case as an example of why parks require visitors to keep their distance from bears and to store food securely."
+  timeline:
+    - ["1990 to 2003", "Treadwell spends summers among Katmai's bears."]
+    - ["5 Oct 2003", "Treadwell and Huguenard are killed at their camp."]
+    - ["6 Oct 2003", "Air taxi pilot finds the camp; rangers kill two bears."]
+    - ["2005", "Grizzly Man documentary released."]
+  safety: "The National Park Service asks visitors in bear country to stay at least 50 yards from bears, never camp on bear trails or near fish streams, and store all food in bear-resistant containers. Fatal bear attacks remain very rare."
+  maps: "Kaflia Bay, Katmai National Park, Alaska"
+  sources:
+    - ["Timothy Treadwell, Wikipedia", "https://en.wikipedia.org/wiki/Timothy_Treadwell"]
+
+- id: night-of-the-grizzlies
+  kind: incident
+  path: /united-states/montana/glacier-national-park/night-of-the-grizzlies-1967/
+  country: united-states
+  region: MT
+  parent_nps: Glacier National Park
+  type: Wildlife
+  name: Night of the Grizzlies (1967)
+  short: Night of the Grizzlies (1967)
+  title: "Night of the Grizzlies: The 1967 Glacier National Park Attacks"
+  h1: "Night of the Grizzlies: two fatal bear attacks in Glacier National Park (1967)"
+  desc: "On the night of 12 to 13 August 1967, grizzly bears killed two young women in separate attacks in Glacier National Park. What happened and what it changed."
+  lead: "On the night of 12 to 13 August 1967, two grizzly bears in separate parts of Glacier National Park, Montana, killed two 19-year-old women, Julie Helgeson and Michele Koons. They were the park's first fatal grizzly attacks, and they reshaped how US national parks manage bears."
+  facts:
+    - ["12 to 13 Aug 1967", "night of the attacks"]
+    - ["2 killed", "in attacks hours and miles apart"]
+    - ["4 bears", "shot by park staff afterwards"]
+  sections:
+    - h: What happened
+      p:
+        - "Around midnight, a grizzly attacked Julie Helgeson and her friend Roy Ducat as they slept in sleeping bags near Granite Park Chalet. Ducat was mauled but ran to other campers for help and survived; Helgeson died of her injuries."
+        - "About four hours later, at a different part of the park, another grizzly entered a campsite at Trout Lake. Four campers escaped by climbing trees, but the bear killed Michele Koons, who could not get out of her sleeping bag in time."
+    - h: Why it happened
+      p:
+        - "Investigators found that bears in both areas had grown used to eating human food and garbage. At Granite Park, scraps from the chalet were left out and bears gathered to feed on them, sometimes in view of guests."
+    - h: What changed
+      p:
+        - "The attacks led to the first modern bear management rules in national parks: bear-proof garbage cans, separate cooking and sleeping areas, cables for hanging food, and permits to limit backcountry campers. Jack Olsen's 1969 book Night of the Grizzlies gave the event its name."
+  timeline:
+    - ["12 Aug 1967, about midnight", "Attack at Granite Park Chalet."]
+    - ["13 Aug 1967, about 4 am", "Attack at Trout Lake."]
+    - ["13 to 14 Aug 1967", "Four bears shot, including both attackers."]
+    - ["1969", "Jack Olsen's book published."]
+  safety: "In grizzly country, carry bear spray, cook and store food away from your tent, and never leave food or rubbish where bears can reach it. Glacier National Park posts current bear warnings and trail closures."
+  maps: "Granite Park Chalet, Glacier National Park, Montana"
+  sources:
+    - ["Night of the Grizzlies, Wikipedia", "https://en.wikipedia.org/wiki/Night_of_the_Grizzlies"]
+
+- id: lake-lanier
+  kind: place
+  path: /united-states/georgia/lake-lanier/
+  country: united-states
+  region: GA
+  type: Lake
+  name: Lake Lanier
+  title: "Lake Lanier Deaths: Yearly Figures, Causes and Safety Record"
+  h1: "Lake Lanier deaths: yearly figures and safety record"
+  desc: "How many people die at Lake Lanier? Georgia DNR recorded 216 deaths from 1994 to 2022, mostly drownings and boating accidents. Yearly figures and causes."
+  lead: "Georgia's Department of Natural Resources recorded 216 deaths at Lake Lanier between 1994 and 2022, about 7 to 11 a year in recent years. Most were drownings and boating accidents. The lake draws more than 10 million visits a year, which is the main reason its toll is high."
+  facts:
+    - ["216", "deaths 1994 to 2022 (Georgia DNR)"]
+    - ["7 to 11", "deaths a year, 2018 to 2022"]
+    - ["10 million+", "visits a year"]
+    - ["About 690 mi", "of shoreline"]
+  table:
+    caption: "Deaths at Lake Lanier by year, Georgia DNR"
+    head: ["Year", "Drownings", "All deaths"]
+    rows:
+      - ["2022", "6", "7"]
+      - ["2021", "4", "9"]
+      - ["2020", "7", "10"]
+      - ["2019", "8", "11"]
+      - ["2018", "8", "11"]
+    note: "Georgia DNR counts boating deaths (the person entered the water from a moving boat) separately from drownings (entered from a fixed place or a stationary boat). Suicides and medical events such as heart attacks are not included."
+  sections:
+    - h: The lake
+      p:
+        - "Lake Lanier is a reservoir in north Georgia, created when the US Army Corps of Engineers built Buford Dam on the Chattahoochee River. Filling began in 1956. It covers about 37,000 acres across Hall, Forsyth, Dawson, Gwinnett and Lumpkin counties."
+    - h: Why so many people die here
+      p:
+        - "With more than 10 million visits a year, even a low rate of accidents adds up to a high number of deaths. Georgia DNR counts drownings and boating deaths separately, and in most recent years drownings have outnumbered boating deaths."
+        - "Stories that the lake is cursed or haunted are common online. Part of the land flooded for the reservoir included Oscarville, a Black community whose residents were driven out of Forsyth County in 1912, and old cemeteries lie under the water. Those histories are real, but the deaths have ordinary causes that safety officials can explain."
+  safety: "Georgia DNR asks everyone on the lake to wear a life jacket, never swim alone or after drinking, and take care when swimming from a boat in open water, where depth and fatigue catch people out. Boating under the influence is illegal in Georgia."
+  maps: "Lake Lanier, Georgia"
+  sources:
+    - ["Georgia DNR, Lake Lanier statistics 1994 to 2018 (PDF)", "https://gadnr.org/sites/default/files/le/pdf/Boating/Lanier%20Stats%201994-2018.pdf"]
+    - ["USA Today via Yahoo News, deaths at Lake Lanier since 1994 (2023)", "https://www.yahoo.com/news/3-recent-deaths-georgias-lake-235424790.html"]
+    - ["Lake Lanier, Wikipedia", "https://en.wikipedia.org/wiki/Lake_Lanier"]
+
+- id: angels-landing
+  kind: place
+  path: /united-states/utah/zion-national-park/angels-landing/
+  country: united-states
+  region: UT
+  parent_nps: Zion National Park
+  type: Trail
+  name: Angels Landing
+  title: "Angels Landing Deaths: How Many Have Died and Safety Facts"
+  h1: "Angels Landing deaths and safety record"
+  desc: "At least 18 people have died at or near Angels Landing in Zion National Park, the most of any hike in Utah. The chains, permits and safety advice."
+  lead: "At least 18 deaths have been recorded at or near Angels Landing in Zion National Park, according to a 2025 study, the most of any hiking route in Utah. Most were falls from the narrow sandstone ridge on the final half mile, where chains help hikers over drops of more than 1,000 feet."
+  facts:
+    - ["18", "deaths at or near the route (2025 study)"]
+    - ["1,488 ft", "height of the rock formation"]
+    - ["5 mi", "round trip, about 1,500 ft of climb"]
+    - ["Permit", "required since 2022"]
+  sections:
+    - h: The route
+      p:
+        - "The hike to Angels Landing climbs about 1,500 feet in 2.5 miles to the top of a 1,488-foot sandstone fin above the Virgin River. After Scout Lookout, the last half mile follows a narrow ridge with sheer drops on both sides. Chains are bolted to the rock for parts of this section."
+        - "Since 2022 the National Park Service has required a permit, issued by lottery, for anyone going beyond Scout Lookout. The park introduced it to reduce crowding on the chains and improve safety."
+    - h: Recent deaths
+      p:
+        - "Deaths continue to happen. A hiker fell to his death from the north side in April 2026; the previous death on the route was in May 2024. The wider Zion National Park recorded 57 deaths in the NPS data from 2007 to early 2026, from all causes."
+  safety: "Turn back at Scout Lookout if the ridge is wet, icy or crowded, or if you are uneasy with heights. Keep three points of contact on the chain section, wear shoes with good grip and never climb outside the chains to pass others."
+  maps: "Angels Landing, Zion National Park, Utah"
+  sources:
+    - ["Angels Landing, Wikipedia (citing Heggie, Hawkes and Kupper 2025)", "https://en.wikipedia.org/wiki/Angels_Landing"]
+    - ["NPS mortality data", "https://home.nps.gov/aboutus/mortality-data.htm"]
+
+- id: half-dome
+  kind: place
+  path: /united-states/california/yosemite-national-park/half-dome/
+  country: united-states
+  region: CA
+  parent_nps: Yosemite National Park
+  type: Trail
+  name: Half Dome
+  title: "Half Dome Deaths: The Cables, Lightning and Safety Record"
+  h1: "Half Dome deaths and safety record"
+  desc: "Ten people have died on the Half Dome cables since they were installed in 1919, and lightning killed two hikers near the top in 1985. Permits and safety advice."
+  lead: "Ten people have died on the Half Dome cable route in Yosemite National Park since the cables were installed in 1919. Lightning also killed two hikers near the summit in 1985. The final 400 feet climbs a steep rock face between two steel cables."
+  facts:
+    - ["10", "deaths on the cables since 1919"]
+    - ["400 ft", "length of the cable climb"]
+    - ["8.2 mi", "each way from the valley, 4,800 ft of climb"]
+    - ["300 a day", "permits, May to October"]
+  sections:
+    - h: The cable route
+      p:
+        - "The hike from Yosemite Valley climbs 4,800 feet. The last 400 feet goes up the dome's shoulder between two steel cables, which are raised onto posts from late May to early October. Without them, the same slope is a technical rock climb."
+        - "Since 2010 hikers have needed a permit to go beyond the sub-dome in season. The park issues 300 a day, mostly by lottery, to cut the crowding that made the cables dangerous."
+    - h: Notable incidents
+      p:
+        - "On 27 July 1985, lightning struck five hikers near the summit during a thunderstorm, killing two. In July 2024 a woman descending the cables in a sudden rainstorm lost her footing and fell about 200 feet. Rain makes the polished granite on the cables very slippery."
+        - "Yosemite as a whole recorded 204 deaths in the NPS data from 2007 to early 2026, the third most of any park unit."
+  safety: "Do not go up the cables if rain or thunderstorms are possible, even if the sky looks clear at the base. Turn around early if clouds build. Wear shoes with good grip, use gloves and stay inside the cables."
+  maps: "Half Dome, Yosemite National Park, California"
+  sources:
+    - ["Half Dome, Wikipedia", "https://en.wikipedia.org/wiki/Half_Dome"]
+    - ["NPS mortality data", "https://home.nps.gov/aboutus/mortality-data.htm"]
+
+- id: lake-mead
+  kind: nps
+  nps: Lake Mead National Recreation Area
+  title: "Lake Mead Deaths and Bodies Found: NPS Figures 2007-2026"
+  h1: "Lake Mead deaths and the bodies found as the water fell"
+  desc: "Lake Mead has more recorded deaths than any other national park unit: 380 from 2007 to early 2026. Causes, yearly figures and the remains found as the lake dropped in 2022."
+  lead: "Lake Mead National Recreation Area has more recorded deaths than any other unit of the US National Park System. The NPS recorded 380 deaths there between January 2007 and February 2026. In 2022, as drought dropped the reservoir to its lowest level since it first filled, falling water exposed several sets of human remains."
+  sections:
+    - h: Remains found as the lake dropped
+      p:
+        - "In May 2022 boaters found a body in a barrel; police are treating it as a homicide. Over the following months more remains surfaced on newly exposed shoreline and sandbars. By April 2023 the Clark County coroner had identified three people: a man who drowned in 1974, a fisherman missing since 1998 and a man who drowned in 2002."
+        - "Lake Mead fell because of a long drought on the Colorado River. In 2022 its level was the lowest since the reservoir first filled after Hoover Dam was built in the 1930s."
+  sources:
+    - ["NPR, remains at Lake Mead identified (April 2023)", "https://www.npr.org/2023/04/27/1172406522/lake-mead-remains-identified-claude-pensingner"]
+
+- id: verruckt
+  kind: place
+  path: /united-states/kansas/verruckt-water-slide/
+  country: united-states
+  region: KS
+  type: Theme park
+  name: Verrückt water slide
+  title: "Verrückt Water Slide: The 2016 Accident and What Followed"
+  h1: "The Verrückt water slide accident (2016)"
+  desc: "A 10-year-old boy died on the Verrückt water slide at Schlitterbahn Kansas City in August 2016. What happened, the charges and the outcome."
+  lead: "In August 2016 a 10-year-old boy was killed on Verrückt, a 168-foot water slide at the Schlitterbahn water park in Kansas City, Kansas, when his raft went airborne and struck the metal frame of the safety netting. The slide, billed as the world's tallest when it opened in 2014, never reopened and was later demolished."
+  facts:
+    - ["168 ft", "height, about 17 storeys"]
+    - ["2014", "opened as the world's tallest water slide"]
+    - ["Aug 2016", "fatal accident"]
+    - ["2019", "criminal charges dismissed"]
+  sections:
+    - h: What happened
+      p:
+        - "Riders went down Verrückt in three-person rafts, dropping 17 storeys before climbing a second hump. On 7 August 2016 the raft carrying the boy and two adult women became airborne at the top of the second hill and hit a hoop supporting the netting above the slide. The boy was killed instantly and both women were injured."
+    - h: Charges and outcome
+      p:
+        - "In 2018 a grand jury indicted the slide's two designers, the park's operations director and the companies involved, on charges ranging from involuntary manslaughter to second-degree murder. In February 2019 a judge dismissed all of the charges, ruling that the grand jury had been unfairly influenced by an exaggerated television episode about the slide and by improper expert testimony."
+        - "Demolition of the slide began in autumn 2018, after investigators released it."
+  safety: "Water slide operators must follow state ride inspection rules, which vary widely across the US. Riders should follow height and weight limits, which exist because a raft's load affects how it moves."
+  maps: "Schlitterbahn Kansas City, Kansas"
+  sources:
+    - ["NPR, judge dismisses charges over boy's death on Kansas water slide (Feb 2019)", "https://www.npr.org/2019/02/25/697647804/judge-dismisses-murder-charges-over-boys-death-on-kansas-waterslide"]
+
+- id: mount-everest
+  kind: place
+  path: /nepal/mount-everest/
+  country: nepal
+  type: Mountain
+  name: Mount Everest
+  title: "Mount Everest Deaths: How Many Have Died and Why"
+  h1: "Mount Everest deaths: totals, causes and the bodies on the mountain"
+  desc: "At least 346 people have died on Mount Everest, according to the Himalayan Database. Deadliest years, main causes and why most bodies stay on the mountain."
+  lead: "At least 346 people have died trying to reach or come down from the summit of Mount Everest, according to the Himalayan Database's peak deaths report of December 2025. Most died from falls, avalanches, altitude illness and exposure, and most bodies have never been brought down."
+  facts:
+    - ["346+", "deaths (Himalayan Database, Dec 2025)"]
+    - ["8,849 m", "summit height"]
+    - ["19", "killed on one day, 25 Apr 2015"]
+    - ["17", "deaths in the 2023 season"]
+  sections:
+    - h: Deadliest years
+      p:
+        - "For almost two decades the 1996 season, when 15 people died, was the deadliest on record. It was overtaken in 2014, when an avalanche in the Khumbu Icefall killed 16 Nepali guides on 18 April, and in 2015, when the Nepal earthquake set off an avalanche that killed 19 people at base camp on 25 April, the most in a single day. In 2019 a record crowd of climbers saw 11 deaths, and in 2023, 17 climbers died."
+    - h: Main causes
+      p:
+        - "Above about 8,000 metres, in the so-called death zone, the air holds about a third of the oxygen at sea level. Lack of oxygen causes deaths directly through altitude sickness and indirectly through exhaustion and poor decisions. Other causes are falls, avalanches, collapsing ice towers called seracs in the Khumbu Icefall, cold and frostbite."
+    - h: Why bodies stay on the mountain
+      p:
+        - "Most people who die high on Everest remain where they fell, because carrying a body down from the death zone is dangerous and costly for the recovery team. Melting snow and ice have exposed more bodies in recent years; four unidentified bodies were brought down in 2019 and five in 2024."
+  related: [everest-1996]
+  safety: "Climbing guides advise setting a firm turnaround time on summit day and keeping to it, carrying enough bottled oxygen, and descending at the first signs of high-altitude cerebral or pulmonary oedema."
+  maps: "Mount Everest"
+  sources:
+    - ["List of people who died climbing Mount Everest, Wikipedia (citing the Himalayan Database)", "https://en.wikipedia.org/wiki/List_of_people_who_died_climbing_Mount_Everest"]
+    - ["Himalayan Database", "https://www.himalayandatabase.com/"]
+
+- id: everest-1996
+  kind: incident
+  parent: mount-everest
+  path: /nepal/mount-everest/1996-disaster/
+  country: nepal
+  type: Climbing
+  name: 1996 Mount Everest disaster
+  short: 1996 Everest disaster
+  title: "1996 Everest Disaster: What Happened on 10-11 May 1996"
+  h1: "The 1996 Mount Everest disaster"
+  desc: "On 10 and 11 May 1996 a blizzard trapped climbers high on Mount Everest and eight died, including two expedition leaders. What happened and why."
+  lead: "On 10 and 11 May 1996, a blizzard struck while dozens of climbers were high on Mount Everest, many of them descending late from the summit. Eight people died, including the expedition leaders Rob Hall and Scott Fischer. Fifteen people died on the mountain that season, a record that stood until 2014."
+  facts:
+    - ["8", "died on 10 to 11 May"]
+    - ["15", "died in the 1996 season"]
+    - ["3", "expeditions lost climbers"]
+  sections:
+    - h: What happened
+      p:
+        - "On 10 May several commercial expeditions, including Adventure Consultants led by Rob Hall and Mountain Madness led by Scott Fischer, set out for the summit from the south side. Bottlenecks at the fixed ropes slowed everyone down, and many climbers reached the top well after the usual 2 pm turnaround time."
+        - "In the afternoon a fierce storm hit, with winds and wind chill near minus 60 degrees. Climbers coming down in darkness lost their way, ran low on bottled oxygen, and some were stranded near the South Col and higher on the summit ridge. Hall, Fischer, two other members of their teams and a guide died on the south side. On the north side, three members of an Indo-Tibetan Border Police team died in the same storm."
+    - h: Why it happened
+      p:
+        - "Accounts differ on the details, but most point to the same causes: the storm itself, late summits after the agreed turnaround time was not enforced, delays at crowded sections such as the Hillary Step, and climbers running out of oxygen."
+    - h: Books and films
+      p:
+        - "Jon Krakauer, a journalist on Hall's expedition, wrote Into Thin Air (1997). The guide Anatoli Boukreev's The Climb (1997) gave a different account, and the survivor Beck Weathers wrote Left for Dead (2000). The 2015 feature film Everest dramatised the events."
+  timeline:
+    - ["10 May 1996, before dawn", "Climbers leave the South Col for the summit."]
+    - ["10 May 1996, afternoon", "Many climbers summit late; a storm moves in."]
+    - ["10 to 11 May 1996", "Eight climbers die on the south and north sides."]
+    - ["1997", "Into Thin Air and The Climb published."]
+  safety: "The 1996 disaster is the main reason guided teams now treat a fixed turnaround time on summit day as a hard rule."
+  maps: "Mount Everest"
+  sources:
+    - ["1996 Mount Everest disaster, Wikipedia", "https://en.wikipedia.org/wiki/1996_Mount_Everest_disaster"]
+
+- id: k2
+  kind: place
+  path: /pakistan/k2/
+  country: pakistan
+  type: Mountain
+  name: K2
+  title: "K2 Deaths and the 2008 Disaster: Safety Record of the Savage Mountain"
+  h1: "K2 deaths and the 2008 disaster"
+  desc: "K2 is one of the deadliest 8,000-metre peaks. In August 2008 falling ice in the Bottleneck killed 11 climbers, the worst single accident in its history."
+  lead: "K2, the world's second-highest mountain, on the border of Pakistan and China, has one of the highest death rates per summit of any 8,000-metre peak. Its worst single accident came on 1 to 2 August 2008, when ice falls in the Bottleneck couloir cut the fixed ropes and 11 climbers died."
+  facts:
+    - ["8,611 m", "summit height"]
+    - ["11", "killed 1 to 2 Aug 2008"]
+    - ["13", "killed in the 1986 season"]
+  sections:
+    - h: The 2008 disaster
+      p:
+        - "On 1 August 2008, 18 climbers reached the summit, many of them late in the day after delays caused by problems with the fixed ropes and crowding in the Bottleneck, a steep gully beneath a wall of hanging ice. As they descended in darkness, chunks of the ice wall broke away, sweeping climbers off the slope and destroying the fixed ropes others needed to get down."
+        - "Eleven people from Serbia, Pakistan, Norway, France, Ireland, South Korea and Nepal died, and three more were seriously injured. It was the worst single accident on K2; the 1986 season had more deaths overall, 13, but in seven separate accidents."
+    - h: Why K2 is so dangerous
+      p:
+        - "K2 is steeper and more technical than Everest, its weather is less predictable, and the standard routes pass under unstable ice. It is also far more remote, which makes rescue very difficult."
+  safety: "Expeditions on K2 rely on a short summer weather window. Guides stress turning back if the Bottleneck is crowded or the ropes are not in place, rather than pushing on late in the day."
+  maps: "K2 mountain"
+  sources:
+    - ["2008 K2 disaster, Wikipedia", "https://en.wikipedia.org/wiki/2008_K2_disaster"]
+
+- id: whakaari
+  kind: place
+  path: /new-zealand/whakaari-white-island/
+  country: new-zealand
+  type: Volcano
+  name: Whakaari / White Island
+  title: "White Island Eruption 2019: What Happened at Whakaari"
+  h1: "The Whakaari / White Island eruption (2019)"
+  desc: "On 9 December 2019 Whakaari / White Island erupted with 47 people on it, killing 22. What happened, the alert level beforehand and the prosecutions."
+  lead: "At 2:11 pm on 9 December 2019, Whakaari / White Island, an active volcano off New Zealand's Bay of Plenty coast, erupted while 47 people were on the island, most of them cruise ship passengers on a day tour. Twenty-two people died, including two whose bodies were never found, and 25 survived with severe burns."
+  facts:
+    - ["47", "people on the island"]
+    - ["22", "deaths"]
+    - ["25", "injured, most with severe burns"]
+    - ["Level 2", "volcanic alert at the time"]
+  sections:
+    - h: What happened
+      p:
+        - "The eruption was a sudden steam-driven blast that sent a plume of ash and rock about 3.7 kilometres into the air and swept the crater floor with hot gas and debris. Of the 47 people on the island, 38 were passengers from the cruise ship Ovation of the Seas. Fourteen of the dead were Australian, five American, two New Zealanders and one German."
+        - "Helicopter pilots and tour staff flew in to pull survivors out in the first hours. Many survivors needed months of burns treatment in New Zealand and Australia."
+    - h: Warnings before the eruption
+      p:
+        - "GeoNet, New Zealand's volcano monitoring service, had raised the alert level to 2, meaning moderate to heightened unrest, on 18 November 2019. Tours continued under that level."
+    - h: Prosecutions
+      p:
+        - "WorkSafe New Zealand charged 13 parties under workplace safety law in 2020. Several tour and helicopter operators pleaded guilty. In 2024 six defendants were ordered to pay a combined NZ$10.21 million in reparations and NZ$2 million in fines. The island's management company was convicted in 2023, but that conviction was overturned on appeal in February 2025."
+  safety: "Whakaari remains an active volcano, monitored by GeoNet. Check current alert levels before any visit to a volcanic area."
+  maps: "Whakaari White Island, New Zealand"
+  sources:
+    - ["2019 Whakaari / White Island eruption, Wikipedia", "https://en.wikipedia.org/wiki/2019_Whakaari_/_White_Island_eruption"]
+
+- id: dreamworld
+  kind: place
+  path: /australia/queensland/dreamworld/
+  country: australia
+  region: Queensland
+  type: Theme park
+  name: Dreamworld
+  title: "Dreamworld Accident 2016: Thunder River Rapids Ride Deaths"
+  h1: "The Dreamworld Thunder River Rapids accident (2016)"
+  desc: "Four people died on Dreamworld's Thunder River Rapids ride on the Gold Coast on 25 October 2016. What happened and the record A$3.6 million fine."
+  lead: "On 25 October 2016 four adults were killed on the Thunder River Rapids ride at Dreamworld, a theme park at Coomera on Queensland's Gold Coast, when their raft collided with another raft at the end of the ride. In 2020 the park's owner, Ardent Leisure, was fined a record A$3.6 million under work health and safety law."
+  facts:
+    - ["25 Oct 2016", "date of the accident"]
+    - ["4", "killed"]
+    - ["A$3.6m", "fine, a Queensland record"]
+  sections:
+    - h: What happened
+      p:
+        - "Thunder River Rapids carried riders in round rafts along a water channel. Near the end of the ride a water pump failed and the water level dropped. An empty raft became stranded on the conveyor that lifts rafts out, and the next raft ran into it and was dragged into the moving conveyor. Two children in the raft, aged 10 and 12, escaped without physical injury; the four adults died."
+        - "The prosecution said the pump failure was the direct cause, with poor maintenance and inadequate shutdown procedures also to blame. It was the third pump failure that day and the fifth that week, and audits had found that a water-level sensor costing under A$3,000 could have prevented the accident."
+    - h: Findings and penalty
+      p:
+        - "Ardent Leisure pleaded guilty to three breaches of Queensland's Work Health and Safety Act 2011. It admitted failing to keep the ride's equipment and systems of work safe and failing to give staff enough training and supervision. The magistrate said the company relied too much on staff procedures that it knew could fail, and had identified practical safety measures it never put in place."
+  safety: "Ride operators are expected to have automatic shutdowns for faults that staff cannot react to in time, which was one of the gaps found at Dreamworld."
+  maps: "Dreamworld, Coomera, Queensland"
+  sources:
+    - ["Queensland Office of Work Health and Safety Prosecutor, Ardent Leisure fined $3.6m", "https://owhsp.qld.gov.au/news-and-media/ardent-leisure-limited-fined-36m-over-dreamworld-fatalities"]
+    - ["SBS News, Ardent Leisure fined $3.6m (Sept 2020)", "https://www.sbs.com.au/news/dreamworld-s-parent-company-ardent-leisure-fined-3-6m-over-fatal-thunder-river-rapids-ride-tragedy"]
