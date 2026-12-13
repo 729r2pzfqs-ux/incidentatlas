@@ -629,7 +629,7 @@ def build_world():
 {world_list()}
 {table(["Country", "Continent", "Pages"], rows, num_cols=(2,))}"""
     page("/world/", "Deaths and Serious Incidents Around the World | Incident Atlas",
-         "Deaths and serious incidents by country: Mount Everest, K2, Whakaari / White Island, Dreamworld and US national parks, from official records and reports.",
+         "Deaths and serious incidents by country: Everest, K2, the Matterhorn, Mont Blanc, Ben Nevis, Kilimanjaro and US national parks, from official records.",
          body, [cld])
 
 
@@ -866,13 +866,13 @@ def build_national_parks():
 
 def build_incidents():
     c, cld = crumbs([(None, "Major incidents")])
-    inc = [p for p in PLACES if p["kind"] != "nps" and (p["kind"] == "incident" or p["type"] in ("Volcano", "Theme park", "Cave"))]
+    inc = [p for p in PLACES if p["kind"] != "nps" and (p["kind"] == "incident" or p["type"] in ("Volcano", "Theme park", "Cave", "Beach"))]
     cards = "".join(f'<li><a class="card" href="{p["path"]}"><b>{esc(short_name(p))}</b><span>{esc(p["type"])}, {esc(COUNTRIES[p["country"]]["name"])}</span></a></li>' for p in inc)
     body = f"""{c}<h1>Major incidents</h1>
 <p class="answer"><strong>Single events that changed how places are managed or that people still ask about years later.</strong> Each page gives the timeline, the official findings and links to the sources.</p>
 <ul class="cards">{cards}</ul>"""
     page("/incidents/", "Major Incidents: Caves, Mountains, Volcanoes and Rides | Incident Atlas",
-         "Major incidents at caves, mountains, volcanoes and theme parks, from Nutty Putty Cave to Whakaari / White Island: what happened, the findings and the sources.",
+         "Major incidents at caves, mountains, beaches and theme parks, from Nutty Putty Cave to the 1910 Wellington avalanche: what happened, the findings and sources.",
          body, [cld])
 
 
