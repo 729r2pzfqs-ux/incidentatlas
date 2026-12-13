@@ -23,6 +23,7 @@ countries:
   switzerland: {name: Switzerland, continent: Europe}
   france: {name: France, continent: Europe}
   tanzania: {name: Tanzania, continent: Africa}
+  thailand: {name: Thailand, continent: Asia}
 
 featured:   # home page order, by search demand
   - nutty-putty-cave
@@ -41,6 +42,8 @@ featured:   # home page order, by search demand
   - matterhorn
   - wellington-avalanche
   - jersey-shore-1916
+  - tham-luang
+  - nepal-snowstorm-2014
 
 places:
 
@@ -763,3 +766,154 @@ places:
   maps: "Matawan Creek New Jersey"
   sources:
     - ["Jersey Shore shark attacks of 1916, Wikipedia", "https://en.wikipedia.org/wiki/Jersey_Shore_shark_attacks_of_1916"]
+
+- id: grand-canyon
+  kind: nps
+  nps: Grand Canyon National Park
+  title: "Grand Canyon Deaths: 227 Since 2007, Causes and the 1956 Air Disaster"
+  h1: "Grand Canyon deaths: falls, heat and the 1956 air disaster"
+  desc: "The NPS recorded 227 deaths at Grand Canyon from 2007 to early 2026, with falls the leading cause. Why the heat is so dangerous, and the 1956 mid-air collision."
+  lead: "Grand Canyon National Park recorded 227 deaths between January 2007 and February 2026, more than any other national park (only Lake Mead National Recreation Area, a different kind of park unit, recorded more). Falls were the most common recorded cause, followed by medical events. The park warns that every year scores of unprepared hikers fall seriously ill, are injured or die, many of them on the long climb back to the rim in summer heat."
+  sections:
+    - h: Heat in the inner canyon
+      p:
+        - "Most trails start at the rim and go down, so the hard part comes last, when hikers are tired and the day is hottest. Summer shade temperatures in the inner canyon can pass 110°F (43°C), and it is far hotter in full sun. The park treats many cases of heat exhaustion each day in summer and sees two to three cases of heatstroke a year."
+        - "Only the Bright Angel and North Kaibab trails have drinking water taps, and these can be off for maintenance. The park says help may be delayed by limited staff and by heat that grounds rescue helicopters, so hikers in the inner canyon must be ready to rescue themselves."
+    - h: The 1956 mid-air collision
+      p:
+        - "On 30 June 1956 two airliners that had left Los Angeles minutes apart, TWA Flight 2 and United Air Lines Flight 718, collided over the canyon. Both crashed into it and all 128 people on board died. It was the first US airline accident with more than 100 deaths. The collision happened in uncontrolled airspace, where pilots were expected to keep apart by sight, and it led to major reforms of air traffic control."
+  sources:
+    - ["Grand Canyon National Park, Hike Smart (NPS)", "https://www.nps.gov/grca/planyourvisit/hike-smart.htm"]
+    - ["1956 Grand Canyon mid-air collision, Wikipedia", "https://en.wikipedia.org/wiki/1956_Grand_Canyon_mid-air_collision"]
+
+- id: yellowstone
+  kind: nps
+  nps: Yellowstone National Park
+  title: "Yellowstone Deaths: Hot Springs, Bison and Road Crashes, NPS Data"
+  h1: "Yellowstone deaths: hot springs, wildlife and roads"
+  desc: "Yellowstone recorded 85 deaths from 2007 to early 2026. More than 20 people have died in its hot springs since the park opened, but road crashes kill most often."
+  lead: "Yellowstone National Park recorded 85 deaths between January 2007 and February 2026. Motor vehicle crashes were the most common recorded cause, and the park itself says traffic accidents are its leading cause of injury and death. Its hot springs are the danger it is best known for: more than 20 people have died from burns after entering or falling into them."
+  sections:
+    - h: Hot springs
+      p:
+        - "Yellowstone has at least 10,000 geothermal features, more than half of the world's geysers among them. The ground around them can be a thin crust over boiling water, and even the runoff can cause serious burns. Swimming or bathing in water that is entirely of thermal origin is illegal, pets are banned from thermal areas, and visitors must stay on the boardwalks."
+    - h: Bison, bears and other wildlife
+      p:
+        - "Bison have injured more people in Yellowstone than any other animal. Visitors must stay at least 25 yards from bison, elk and other animals, and at least 100 yards from bears, wolves and cougars. Since 1970, 91 per cent of the people injured by bears in the park were hiking alone or with one partner."
+  sources:
+    - ["Yellowstone National Park, Safety (NPS)", "https://www.nps.gov/yell/planyourvisit/safety.htm"]
+    - ["Yellowstone National Park, Wikipedia", "https://en.wikipedia.org/wiki/Yellowstone_National_Park"]
+
+- id: yosemite
+  kind: nps
+  nps: Yosemite National Park
+  title: "Yosemite Deaths: 204 Since 2007, Falls, Waterfalls and Rivers"
+  h1: "Yosemite deaths: falls, waterfalls and rivers"
+  desc: "Yosemite recorded 204 deaths from 2007 to early 2026, and falls caused about a third of them. Why waterfalls and spring rivers kill visitors every year."
+  lead: "Yosemite National Park recorded 204 deaths between January 2007 and February 2026, with falls the most common recorded cause. The park warns that every year people are swept over waterfalls to their deaths after swimming or wading above them."
+  sections:
+    - h: Waterfalls and rivers
+      p:
+        - "In late spring and early summer, rivers and creeks are swollen with snowmelt. The current is powerful and the water icy, and rocks at the edge are slippery whether wet or dry. The park's advice is never to swim or wade upstream from the brink of a waterfall, even if the water looks shallow and calm, and never to cross a stream above rapids or falls."
+    - h: Rockfall
+      p:
+        - "Several rockfalls happen in Yosemite Valley every year, and they can injure or kill people on or below the cliffs. The park studies rockfall hazards but says it cannot monitor every area where they may occur."
+  sources:
+    - ["Yosemite National Park, Safety (NPS)", "https://www.nps.gov/yose/planyourvisit/safety.htm"]
+
+- id: tham-luang
+  kind: place
+  path: /thailand/tham-luang-cave/
+  country: thailand
+  type: Cave
+  name: Tham Luang cave
+  title: "Thai Cave Rescue 2018: How the Tham Luang Team Was Saved"
+  h1: "The 2018 Tham Luang cave rescue in Thailand"
+  desc: "In 2018 twelve boys and their coach were trapped for over two weeks in the flooded Tham Luang cave in Thailand. How they were found and brought out."
+  lead: "On 23 June 2018 twelve boys from a junior football team, aged 11 to 16, and their 25-year-old assistant coach entered Tham Luang Nang Non cave in Chiang Rai province, northern Thailand. Monsoon rain flooded the cave behind them. They were found alive on 2 July, about 2 km in, and between 8 and 10 July all 13 were brought out by an international team of divers. A former Thai Navy SEAL died during the operation, and a second SEAL died the following year of an infection caught during it."
+  facts:
+    - ["18 days", "23 June to 10 July 2018"]
+    - ["13", "trapped and rescued"]
+    - ["About 10,000", "people involved in the rescue"]
+    - ["2", "rescuers died"]
+  sections:
+    - h: Trapped by the monsoon
+      p:
+        - "Tham Luang is a limestone cave system about 10 km long under Doi Nang Non, on the border with Myanmar. Part of it floods every year, and a sign at the entrance warns against going in during the rainy season, from July to November. Soon after the team went in, heavy rain began and partly flooded the cave, blocking their way out. Rising water and strong currents kept searchers back, and the group was out of contact for more than a week."
+        - "On 2 July the British cave divers John Volanthen and Rick Stanton found all 13 alive on a raised rock ledge about 2 km from the entrance."
+    - h: The rescue
+      p:
+        - "Rescuers weighed teaching the boys to dive, drilling a new way in, or waiting months for the water to fall. With more rain forecast for 11 July, they chose to bring the group out underwater: each boy was fitted with a full face oxygen mask, sedated and guided out by divers. Between 8 and 10 July all 12 boys and their coach were brought out."
+        - "The operation involved as many as 10,000 people, including more than 100 divers, 900 police officers and 2,000 soldiers. More than a billion litres of water were pumped from the cave."
+    - h: Rescuers who died
+      p:
+        - "Saman Kunan, a 37-year-old former Royal Thai Navy SEAL, died of asphyxiation on 6 July while returning from delivering air tanks along the route. In December 2019 Navy SEAL Beirut Pakbara died of a blood infection he caught during the operation. Thailand's Navy SEALs now train in cave diving."
+  timeline:
+    - ["23 Jun 2018", "Team enters the cave; rain floods the passages behind them."]
+    - ["2 Jul 2018", "British divers find all 13 alive about 2 km in."]
+    - ["6 Jul 2018", "Former Navy SEAL Saman Kunan dies in the cave."]
+    - ["8 to 10 Jul 2018", "All 12 boys and the coach are brought out."]
+    - ["Dec 2019", "Navy SEAL Beirut Pakbara dies of an infection from the rescue."]
+  safety: "Do not enter caves in the rainy season, and check local warnings before going underground."
+  maps: "Tham Luang Nang Non cave"
+  sources:
+    - ["Tham Luang cave rescue, Wikipedia", "https://en.wikipedia.org/wiki/Tham_Luang_cave_rescue"]
+
+- id: annapurna
+  kind: place
+  path: /nepal/annapurna/
+  country: nepal
+  type: Mountain
+  name: Annapurna
+  title: "Annapurna Deaths: Fatality Rate and the 2014 Trekking Disaster"
+  h1: "Annapurna deaths and the 2014 snowstorm"
+  desc: "Annapurna I has one of the highest death rates of any 8,000 m peak: 72 climbing deaths for 365 ascents to 2022. Plus the 2014 snowstorm that killed 43 people."
+  lead: "Annapurna I, in central Nepal, is the tenth-highest mountain in the world at 8,091 metres and has long been one of the most dangerous to climb. By January 2022 there had been 365 ascents and 72 climbing deaths, a death rate of just under 20 per cent. The surrounding massif is also home to the Annapurna Circuit, where a snowstorm in October 2014 killed at least 43 people."
+  facts:
+    - ["8,091 m", "Annapurna I"]
+    - ["72", "climbing deaths to Jan 2022"]
+    - ["365", "summit ascents to Jan 2022"]
+    - ["43+", "killed in the 2014 snowstorm"]
+  sections:
+    - h: Why Annapurna is so dangerous
+      p:
+        - "The Annapurna massif is 55 km long, between the Kali Gandaki Gorge and the Pokhara Valley. Its peaks have long been among the most treacherous in the world to climb. The south face of Annapurna I is a rock wall about 3,000 metres high and one of the hardest climbs anywhere."
+  safety: "Climbers on Annapurna I face a high avalanche risk. Trekkers on the Annapurna Circuit should check forecasts before crossing the Thorong La pass and turn back if a storm is coming."
+  maps: "Annapurna I Nepal"
+  sources:
+    - ["Annapurna massif, Wikipedia", "https://en.wikipedia.org/wiki/Annapurna_Massif"]
+
+- id: nepal-snowstorm-2014
+  kind: incident
+  parent: annapurna
+  path: /nepal/annapurna/2014-snowstorm/
+  country: nepal
+  type: Avalanche
+  name: 2014 Nepal snowstorm disaster
+  short: 2014 Annapurna snowstorm
+  title: "2014 Annapurna Snowstorm: Nepal's Worst Trekking Disaster"
+  h1: "The 2014 Nepal snowstorm disaster on the Annapurna Circuit"
+  desc: "On 14 October 2014 a snowstorm and avalanches around Annapurna and Dhaulagiri killed at least 43 people, 21 of them trekkers. What happened and what changed."
+  lead: "On 14 October 2014, the remains of Cyclone Hudhud brought a severe snowstorm and avalanches to the Annapurna and Dhaulagiri areas of central Nepal. At least 43 people died, including at least 21 trekkers on the Annapurna Circuit, along with Nepali guides, cooks and yak herders. About 175 were injured, many with severe frostbite. It is described as Nepal's worst trekking disaster."
+  facts:
+    - ["43+", "killed"]
+    - ["175", "injured"]
+    - ["407", "rescued by 19 Oct"]
+    - ["About 1.8 m", "of snow in 12 hours"]
+  sections:
+    - h: What happened
+      p:
+        - "The storm came from an unusual merger of a tropical cyclone with an upper-level trough. Almost 1.8 metres of snow fell in 12 hours, the worst storm in a decade. About 100 trekkers were believed to have left a guest house at 4,800 metres that morning to cross the Thorong La pass. Power, mobile phone and internet links failed in Manang district, which slowed the response."
+        - "Helicopters searched for survivors at up to 5,790 metres. By the time search and rescue ended on 19 October, 407 people had been rescued, 226 of them foreigners. Among the dead were trekkers from several countries and two Slovak climbers at Dhaulagiri base camp."
+    - h: Afterwards
+      p:
+        - "Local authorities were criticised for not warning trekkers and residents of the coming weather; there was no system at the time to pass weather warnings to trekkers on the trail. Nepal's prime minister promised better warning systems, and the tourism ministry called for more emergency shelters and better weather tracking. Proposed rules included a trekker registry, checkpoints, GPS tracking and mandatory trained local guides."
+  timeline:
+    - ["14 Oct 2014", "Snowstorm and avalanches hit Manang and Mustang districts."]
+    - ["15 Oct 2014", "First trekkers and guides rescued."]
+    - ["19 Oct 2014", "Search ends; 407 people rescued."]
+  safety: "October is peak trekking season on the Annapurna Circuit. Check the forecast before the Thorong La crossing, go with a licensed guide and wait out bad weather at lower altitude."
+  maps: "Thorong La pass Nepal"
+  sources:
+    - ["2014 Nepal snowstorm disaster, Wikipedia", "https://en.wikipedia.org/wiki/2014_Nepal_snowstorm_disaster"]
+    - ["Annapurna massif, Wikipedia", "https://en.wikipedia.org/wiki/Annapurna_Massif"]
