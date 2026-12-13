@@ -40,8 +40,8 @@ DOMAIN = "incidentatlas.org"
 EMAIL = "info@incidentatlas.org"
 CSS_V = "1"
 
-GA_ID = ""        # set once the GA4 property exists
-AHREFS_KEY = ""   # Ahrefs Web Analytics key
+GA_ID = "G-N4TYMK2S0R"
+AHREFS_KEY = "hxQr4FGQTuesGz5rJsT+WA"
 CONSENT_DENIED_REGIONS = [
     "BE", "BG", "CZ", "DK", "DE", "EE", "IE", "GR", "ES", "FR", "HR", "IT", "CY",
     "LV", "LT", "LU", "HU", "MT", "NL", "AT", "PL", "PT", "RO", "SI", "SK", "FI",
@@ -931,7 +931,8 @@ def build_static_pages():
 <h2>Hosting</h2>
 <p>The site is hosted on GitHub Pages. GitHub may log technical data such as your IP address when your browser requests a page, as described in GitHub's privacy statement.</p>
 <h2>Analytics and advertising</h2>
-<p>We may use analytics to count visits and advertising to fund the site. Where these services set cookies or process personal data, visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent first. Third-party vendors, including Google, may use cookies to serve ads based on prior visits to this or other websites. You can opt out of personalised advertising at <a href="https://adssettings.google.com/" rel="noopener">Google Ads Settings</a>.</p>
+<p>We use Google Analytics 4 to count visits and see which pages are read. In the European Economic Area, the United Kingdom and Switzerland it runs with analytics storage denied by default. We also use Ahrefs Web Analytics, which sets no cookies and collects no personal data.</p>
+<p>We may use advertising to fund the site later. Where these services set cookies or process personal data, visitors in the European Economic Area, the United Kingdom and Switzerland are asked for consent first. Third-party vendors, including Google, may use cookies to serve ads based on prior visits to this or other websites. You can opt out of personalised advertising at <a href="https://adssettings.google.com/" rel="noopener">Google Ads Settings</a>.</p>
 <h2>Your rights</h2>
 <p>We hold no accounts or profiles, but you can contact us with any request at {email_link()}.</p></div>""", [cld])
 
