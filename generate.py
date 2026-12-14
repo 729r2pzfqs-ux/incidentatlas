@@ -55,6 +55,7 @@ TODAY = datetime.date.today()
 UPDATED = TODAY.strftime("%-d %B %Y")
 
 NPS_SOURCE = "https://home.nps.gov/aboutus/mortality-data.htm"
+DATA_LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 NPS_THROUGH = "February 2026"
 MIN_INDEX = 5          # NPS park pages with fewer deaths are noindex
 CRISIS = ('<p class="crisis"><strong>If you are struggling,</strong> help is available. In the US, call or text '
@@ -803,7 +804,7 @@ def build_parks():
             desc = desc[:157].rsplit(" ", 1)[0] + "."
         ld = [cld, {"@context": "https://schema.org", "@type": "Dataset", "name": f"Deaths recorded at {pk.display}, 2007 to 2026",
                     "description": desc, "creator": {"@type": "Organization", "name": "National Park Service"},
-                    "isBasedOn": NPS_SOURCE, "temporalCoverage": "2007-01-01/2026-02-20"}]
+                    "isBasedOn": NPS_SOURCE, "license": DATA_LICENSE, "temporalCoverage": "2007-01-01/2026-02-20"}]
         page(pk.url, title, desc, "\n".join(x for x in body if x), ld, noindex=not pk.indexed)
 
 
@@ -928,6 +929,8 @@ def build_static_pages():
 <p>Pages for lakes, caves, mountains, volcanoes and theme parks are written by hand from agency statistics, coroner and court findings, and established reference works, which are listed at the end of each page with the date we checked them.</p>
 <h2>How we write about people</h2>
 <p>We name people only when officials released their names and the case was widely reported, never in page titles, and never when the person was a child. We do not publish photographs of victims or graphic detail. Families can ask us to remove a name at {email_link()}.</p>
+<h2 id="license">License and reuse</h2>
+<p>The NPS mortality records are a work of the US federal government and are in the public domain. Our own compilations of them (the park tables, counts by cause, year and activity, and the rankings) are published under the <a href="{DATA_LICENSE}" rel="license noopener">Creative Commons Attribution 4.0 International license (CC BY 4.0)</a>. You may copy, adapt and republish them, including commercially, if you credit Incident Atlas with a link to the page you used. The written text on hand-made place and incident pages is not covered by this license; quote it briefly with a link.</p>
 <h2>Counting and risk</h2>
 <p>A place with many deaths is not necessarily more dangerous for any one visitor. Busy parks, long roads and big reservoirs see more deaths because more people are there. Where a source gives visitor numbers we say so.</p>
 </div>{updated_line()}""", [cld])
@@ -972,6 +975,7 @@ def build_static_pages():
          f"""{c}<h1>Terms of use</h1><div class="prose">
 <p>Last updated {UPDATED}.</p>
 <p>The content on {DOMAIN} is general information from public sources. It is not safety, legal or medical advice. Conditions at parks, lakes and mountains change; check with the managing agency before you go.</p>
+<p>Data tables built from the NPS mortality data may be reused under CC BY 4.0, as explained on <a href="/about-the-data/#license">About the data</a>. Other text on the site may be quoted briefly with a link.</p>
 <p>The site is provided as is, without warranties of any kind. To the extent permitted by law we accept no liability for loss arising from use of the site.</p>
 <p>Questions: {email_link()}.</p></div>""", [cld])
 
