@@ -980,9 +980,18 @@ def build_static_pages():
 <p>Questions: {email_link()}.</p></div>""", [cld])
 
     PAGES["/404.html"] = (head("Page not found | Incident Atlas", "Page not found.", "/404.html", noindex=True) + header("/404.html")
+                          + FIX_AMP_JS
                           + '<main id="main-content"><div class="wrap"><h1>Page not found</h1><p>That page does not exist. '
                             'Try the <a href="/united-states/">US state map</a> or <a href="/national-parks/">all national park units</a>.</p></div></main>\n'
                           + footer() + "</body>\n</html>\n")
+
+
+# Google Alerts, Facebook and X share links sometimes glue their tracking onto
+# the path with "&" instead of "?" (/national-parks/&ct=ga&cd=...), which 404s.
+# The 404 page cuts the path at the first "&" (or "%26") and redirects there,
+# keeping any real query string. No loop: the cleaned path has no "&".
+FIX_AMP_JS = ("<script>(function(){var p=location.pathname,i=p.search(/&|%26/i);"
+              "if(i>0){location.replace(p.slice(0,i)+location.search+location.hash);}})();</script>\n")
 
 
 # --------------------------------------------------------------------------
